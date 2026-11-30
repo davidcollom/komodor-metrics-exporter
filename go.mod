@@ -1,6 +1,6 @@
 module github.com/davidcollom/komodor-metrics-exporter
 
-go 1.27.1
+go 1.27.4
 
 require (
 	github.com/hashicorp/go-retryablehttp v0.7.8
